@@ -36,7 +36,7 @@ Everything runs in your browser, so your template and data are never sent to a s
 
 ```bash
 git clone https://github.com/RishiBuilds/certcascade.git
-cd certcascade
+cd certcascade/certcascade
 npm install
 npm run dev
 ```
